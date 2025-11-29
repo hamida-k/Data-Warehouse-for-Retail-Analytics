@@ -1,0 +1,7 @@
+CREATE SCHEMA IF NOT EXISTS business_data;
+
+CREATE SCHEMA IF NOT EXISTS after_sales_services;
+
+CREATE SCHEMA IF NOT EXISTS analyst;
+
+CREATE SCHEMA IF NOT EXISTS geography;

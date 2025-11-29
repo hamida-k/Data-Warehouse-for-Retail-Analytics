@@ -1,0 +1,194 @@
+country,currency,capital_city,region,continent
+Afghanistan,Afghan afghani,Kabul,Southern Asia,Asia
+Albania,Albanian lek,Tirana,Southern Europe,Europe
+Algeria,Algerian dinar,Algiers,Northern Africa,Africa
+Andorra,Euro,Andorra la Vella,Southern Europe,Europe
+Angola,Angolan kwanza,Luanda,Middle Africa,Africa
+Antigua and Barbuda,East Caribbean dollar,Saint John's,Caribbean,Americas
+Argentina,Argentine peso,Buenos Aires,South America,Americas
+Armenia,Armenian dram,Yerevan,Western Asia,Asia
+Australia,Australian dollar,Canberra,Australia and New Zealand,Oceania
+Austria,Euro,Vienna,Western Europe,Europe
+Azerbaijan,New Azeri manat,Baku,Western Asia,Asia
+Bahrain,Bahraini dinar,Manama,Western Asia,Asia
+Bangladesh,Bangladeshi taka,Dhaka,Southern Asia,Asia
+Barbados,Barbados dollar,Bridgetown,Caribbean,Americas
+Belarus,Belarusian rubel,Minsk,Eastern Europe,Europe
+Belgium,Euro,Brussels,Western Europe,Europe
+Belize,Belize dollar,Belmopan,Central America,Americas
+Benin,West African CFA franc,Porto-Novo,Western Africa,Africa
+Bhutan,Bhutanese ngultrum,Thimphu,Southern Asia,Asia
+Bolivia,Bolivian Boliviano,Sucre,South America,Americas
+Bosnia and Herzegovina,Bosnia and Herzegovina convertible mark,Sarajevo,Southern Europe,Europe
+Botswana,Botswana pula,Gaborone,Southern Africa,Africa
+Brazil,Brazilian real,Brasília,South America,Americas
+Brunei,Brunei dollar,Bandar Seri Begawan,South-Eastern Asia,Asia
+Bulgaria,Bulgarian lev,Sofia,Eastern Europe,Europe
+Burkina Faso,West African CFA franc,Ouagadougou,Western Africa,Africa
+Burundi,Burundi franc,Bujumbura,Eastern Africa,Africa
+Cabo Verde,Cabo Verde escudo,Praia,Western Africa,Africa
+Cambodia,Cambodian riel,Phnom Penh,South-Eastern Asia,Asia
+Cameroon,Central African CFA franc,Yaoundé,Middle Africa,Africa
+Canada,Canadian dollar,Ottawa,Northern America,Americas
+Central African Republic,Central African CFA franc,Bangui,Middle Africa,Africa
+Chad,Central African CFA franc,N'Djamena,Middle Africa,Africa
+Chile,Chilean peso,Santiago,South America,Americas
+China,Chinese yuan,Beijing,Eastern Asia,Asia
+Colombia,Colombian peso,Bogotá,South America,Americas
+Comoros,Comorian franc,Moroni,Eastern Africa,Africa
+Congo,Central African CFA franc,Brazzaville,Middle Africa,Africa
+Costa Rica,Costa Rican colon,San José,Central America,Americas
+Côte d'Ivoire,West African CFA franc,Yamoussoukro,Western Africa,Africa
+Croatia,Croatian kuna,Zagreb,Southern Europe,Europe
+Cuba,Cuban peso,Havana,Caribbean,Americas
+Cyprus,Euro,Nicosia,Southern Europe,Europe
+Czech Republic,Czech koruna,Prague,Eastern Europe,Europe
+Dem. People's Rep. Korea,Democratic People's Republic of Korean won,Pyongyang,Eastern Asia,Asia
+Dem. Rep. Congo,Congolese franc,Kinshasa,Middle Africa,Africa
+Denmark,Danish krone,Copenhagen,Northern Europe,Europe
+Djibouti,Djibouti franc,Djibouti,Eastern Africa,Africa
+Dominica,East Caribbean dollar,Roseau,Caribbean,Americas
+Dominican Republic,Dominican peso,Santo Domingo,Caribbean,Americas
+Ecuador,U.S. dollar,Quito,South America,Americas
+Egypt,Egyptian pound,Cairo,Northern Africa,Africa
+El Salvador,U.S. dollar,San Salvador,Central America,Americas
+Equatorial Guinea,Central African CFA franc,Malabo,Middle Africa,Africa
+Eritrea,Eritrean nakfa,Asmara,Eastern Africa,Africa
+Estonia,Euro,Tallinn,Northern Europe,Europe
+Eswatini,Swazi lilangeni,Lobamba,Southern Africa,Africa
+Ethiopia,Ethiopian birr,Addis Ababa,Eastern Africa,Africa
+Fiji,Fijian dollar,Suva,Melanesia,Oceania
+Finland,Euro,Helsinki,Northern Europe,Europe
+France,Euro,Paris,Western Europe,Europe
+Gabon,Central African CFA franc,Libreville,Middle Africa,Africa
+Georgia,Georgian lari,Tbilisi,Western Asia,Asia
+Germany,Euro,Berlin,Western Europe,Europe
+Ghana,New Ghanaian cedi,Accra,Western Africa,Africa
+Greece,Euro,Athens,Southern Europe,Europe
+Grenada,East Caribbean dollar,St. George's,Caribbean,Americas
+Guatemala,Guatemalan quetzal,Guatemala City,Central America,Americas
+Guinea,Guinean franc,Conakry,Western Africa,Africa
+Guinea-Bissau,West African CFA franc,Bissau,Western Africa,Africa
+Guyana,Guyana dollar,Georgetown,South America,Americas
+Haiti,Haitian gourde,Port-au-Prince,Caribbean,Americas
+Honduras,Honduran lempira,Tegucigalpa,Central America,Americas
+Hungary,Hungarian forint,Budapest,Eastern Europe,Europe
+Iceland,Iceland krona,Reykjavík,Northern Europe,Europe
+India,Indian rupee,New Delhi,Southern Asia,Asia
+Indonesia,Indonesian rupiah,Jakarta,South-Eastern Asia,Asia
+Iran,Iranian rial,Tehran,Southern Asia,Asia
+Iraq,Iraqi dinar,Baghdad,Western Asia,Asia
+Ireland,Euro,Dublin,Northern Europe,Europe
+Zimbabwe,U.S. dollar,Harare,Eastern Africa,Africa
+Italy,Euro,Rome,Southern Europe,Europe
+Jamaica,Jamaican dollar,Kingston,Caribbean,Americas
+Japan,Japanese yen,Tokyo,Eastern Asia,Asia
+Jordan,Jordanian dinar,Amman,Western Asia,Asia
+Kazakhstan,Kazakh tenge,Astana,Central Asia,Asia
+Kenya,Kenyan shilling,Nairobi,Eastern Africa,Africa
+Kiribati,Australian dollar,South Tarawa,Micronesia,Oceania
+Korea,Korean won,Seoul,Eastern Asia,Asia
+Kuwait,Kuwaiti dinar,Kuwait City,Western Asia,Asia
+Kyrgyz Republic,Kyrgyz som,Bishkek,Central Asia,Asia
+Lao PDR,Lao kip,Vientiane,South-Eastern Asia,Asia
+Latvia,Euro,Riga,Northern Europe,Europe
+Lebanon,Lebanese pound,Beirut,Western Asia,Asia
+Lesotho,Lesotho loti,Maseru,Southern Africa,Africa
+Liberia,U.S. dollar,Monrovia,Western Africa,Africa
+Libya,Libyan dinar,Tripoli,Northern Africa,Africa
+Liechtenstein,Swiss franc,Vaduz,Western Europe,Europe
+Lithuania,Euro,Vilnius,Northern Europe,Europe
+Luxembourg,Euro,Luxembourg,Western Europe,Europe
+Madagascar,Malagasy ariary,Antananarivo,Eastern Africa,Africa
+Malawi,Malawi kwacha,Lilongwe,Eastern Africa,Africa
+Malaysia,Malaysian ringgit,Kuala Lumpur,South-Eastern Asia,Asia
+Maldives,Maldivian rufiyaa,Malé,Southern Asia,Asia
+Mali,West African CFA franc,Bamako,Western Africa,Africa
+Malta,Euro,Valletta,Southern Europe,Europe
+Marshall Islands,U.S. dollar,Majuro,Micronesia,Oceania
+Mauritania,Mauritanian ouguiya,Nouakchott,Western Africa,Africa
+Mauritius,Mauritian rupee,Port Louis,Eastern Africa,Africa
+Mexico,Mexican peso,Mexico City,Central America,Americas
+Micronesia,U.S. dollar,Palikir,Micronesia,Oceania
+Moldova,Moldovan leu,Chișinău,Eastern Europe,Europe
+Monaco,Euro,Monaco,Western Europe,Europe
+Mongolia,Mongolian tugrik,Ulan Bator,Eastern Asia,Asia
+Montenegro,Euro,Podgorica,Southern Europe,Europe
+Morocco,Moroccan dirham,Rabat,Northern Africa,Africa
+Mozambique,New Mozambican metical,Maputo,Eastern Africa,Africa
+Myanmar,Myanmar kyat,Naypyidaw,South-Eastern Asia,Asia
+Namibia,Namibian dollar,Windhoek,Southern Africa,Africa
+Nauru,Australian dollar,Yaren,Micronesia,Oceania
+Nepal,Nepalese rupee,Kathmandu,Southern Asia,Asia
+Netherlands,Euro,Amsterdam,Western Europe,Europe
+New Zealand,New Zealand dollar,Wellington,Australia and New Zealand,Oceania
+Nicaragua,Nicaraguan gold cordoba,Managua,Central America,Americas
+Niger,West African CFA franc,Niamey,Western Africa,Africa
+Nigeria,Nigerian naira,Abuja,Western Africa,Africa
+North Macedonia,Macedonian denar,Skopje,Southern Europe,Europe
+Norway,Norwegian krone,Oslo,Northern Europe,Europe
+Oman,Omani rial,Muscat,Western Asia,Asia
+Pakistan,Pakistani rupee,Islamabad,Southern Asia,Asia
+Palau,U.S. dollar,Ngerulmud,Micronesia,Oceania
+Panama,Panamanian balboa,Panama City,Central America,Americas
+Papua New Guinea,Papua New Guinea kina,Port Moresby,Melanesia,Oceania
+Paraguay,Paraguayan guarani,Asunción,South America,Americas
+Peru,Peruvian new sol,Lima,South America,Americas
+Philippines,Philippine peso,Manila,South-Eastern Asia,Asia
+Poland,Polish zloty,Warsaw,Eastern Europe,Europe
+Portugal,Euro,Lisbon,Southern Europe,Europe
+Qatar,Qatari riyal,Doha,Western Asia,Asia
+Romania,New Romanian leu,Bucharest,Eastern Europe,Europe
+Russia,Russian ruble,Moscow,Eastern Europe,Europe
+Rwanda,Rwandan franc,Kigali,Eastern Africa,Africa
+Samoa,Samoan tala,Apia,Polynesia,Oceania
+San Marino,Euro,City of San Marino,Southern Europe,Europe
+Sao Tomé and Principe,Sao Tomé and Principe dobra,Sao Tomé,Middle Africa,Africa
+Saudi Arabia,Saudi Arabian riyal,Riyadh,Western Asia,Asia
+Senegal,West African CFA franc,Dakar,Western Africa,Africa
+Serbia,New Serbian dinar,Belgrade,Southern Europe,Europe
+Seychelles,Seychelles rupee,Victoria,Eastern Africa,Africa
+Sierra Leone,Sierra Leonean leone,Freetown,Western Africa,Africa
+Singapore,Singapore dollar,Singapore,South-Eastern Asia,Asia
+Slovak Republic,Euro,Bratislava,Eastern Europe,Europe
+Slovenia,Euro,Ljubljana,Southern Europe,Europe
+Solomon Islands,Solomon Islands dollar,Honiara,Melanesia,Oceania
+Somalia,Somali shilling,Mogadishu,Eastern Africa,Africa
+South Africa,South African rand,Pretoria,Southern Africa,Africa
+South Sudan,South Sudanese Pound,Juba,Middle Africa,Africa
+Spain,Euro,Madrid,Southern Europe,Europe
+Sri Lanka,Sri Lankan rupee,Colombo,Southern Asia,Asia
+St. Kitts and Nevis,East Caribbean dollar,Basseterre,Caribbean,Americas
+St. Lucia,East Caribbean dollar,Castries,Caribbean,Americas
+St. Vincent and the Grenadines,East Caribbean dollar,Kingstown,Caribbean,Americas
+Sudan,Sudanese pound,Khartoum,Northern Africa,Africa
+Suriname,Suriname dollar,Paramaribo,South America,Americas
+Sweden,Swedish krona,Stockholm,Northern Europe,Europe
+Switzerland,Swiss franc,Bern,Western Europe,Europe
+Syrian Arab Republic,Syrian pound,Damascus,Western Asia,Asia
+Tajikistan,Tajik somoni,Dushanbe,Central Asia,Asia
+Tanzania,Tanzanian shilling,Dodoma,Eastern Africa,Africa
+Thailand,Thai baht,Bangkok,South-Eastern Asia,Asia
+The Bahamas,Bahamian dollar,Nassau,Caribbean,Americas
+The Gambia,Gambian dalasi,Banjul,Western Africa,Africa
+Timor-Leste,U.S. dollar,Dili,South-Eastern Asia,Asia
+Togo,West African CFA franc,Lomé,Western Africa,Africa
+Tonga,Tongan pa'anga,Nuku'alofa,Polynesia,Oceania
+Trinidad and Tobago,Trinidad and Tobago dollar,Port of Spain,Caribbean,Americas
+Tunisia,Tunisian dinar,Tunis,Northern Africa,Africa
+Turkey,New Turkish lira,Ankara,Western Asia,Asia
+Turkmenistan,New Turkmen manat,Ashgabat,Central Asia,Asia
+Tuvalu,Australian dollar,Funafuti,Polynesia,Oceania
+Uganda,Ugandan shilling,Kampala,Eastern Africa,Africa
+Ukraine,Ukrainian hryvnia,Kiev,Eastern Europe,Europe
+United Arab Emirates,U.A.E. dirham,Abu Dhabi,Western Asia,Asia
+United Kingdom,Pound sterling,London,Northern Europe,Europe
+United States,U.S. dollar,"Washington, D.C.",Northern America,Americas
+Uruguay,Uruguayan peso,Montevideo,South America,Americas
+Uzbekistan,Uzbek som,Tashkent,Central Asia,Asia
+Vanuatu,Vanuatu vatu,Port Vila,Melanesia,Oceania
+Venezuela,Venezuelan bolivar fuerte,Caracas,South America,Americas
+Vietnam,Vietnamese dong,Hanoi,South-Eastern Asia,Asia
+West Bank and Gaza,Israeli new shekel,Ramallah,Western Asia,Asia
+Yemen,Yemeni rial,Sana'a,Western Asia,Asia
+Zambia,New Zambian kwacha,Lusaka,Eastern Africa,Africa
